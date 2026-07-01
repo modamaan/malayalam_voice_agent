@@ -50,6 +50,10 @@ class TextRequest(BaseModel):
 
 # ─── Endpoints ────────────────────────────────────────────────────────────────
 
+@app.get("/")
+def read_root():
+    return {"message": "Amaan AI Backend is running!"}
+
 @app.get("/health")
 def health():
     return {"status": "ok", "agent": "Amaan AI"}
